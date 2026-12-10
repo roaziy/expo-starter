@@ -2,7 +2,7 @@
 
 Reusable Expo starter. Clone it, rename, ship.
 
-**Stack:** Expo SDK 58 · Expo Router (file-based) · NativeWind 5 / Tailwind 4 · TypeScript · React Native 0.88
+**Stack:** Expo SDK 58 · Expo Router (file-based) · NativeWind 5 (rc) / Tailwind 4 · TypeScript · React Native 0.88
 
 ## Use this as a template
 
@@ -18,7 +18,7 @@ Then:
 
 ```bash
 cd my-app
-npx expo install   # install deps (SDK-aware)
+npm install
 npx expo start
 ```
 
@@ -38,7 +38,7 @@ npx expo install --fix  # realign deps to the SDK
 
 - `src/app/` — routes. Every file is a screen; `_layout.tsx` defines navigators. Keep non-route code out.
 - `src/components/`, `src/hooks/`, `src/constants/` — everything else.
-- `global.css` + `nativewind` — Tailwind classes via `className`.
+- `src/global.css` + NativeWind — Tailwind classes via `className`.
 
 ## Keeping the SDK current
 
